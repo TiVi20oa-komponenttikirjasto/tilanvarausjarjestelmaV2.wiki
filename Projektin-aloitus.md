@@ -2,7 +2,8 @@
 Käy w3school django tutoriaali läpi, jotta tiedät miten projekti alustetaan ja jatka sen jälkeen projektin työstämistä haluamallasi tavalla. Tässä linkki `W3School`-tutoriaaliin https://www.w3schools.com/django/index.php.
 Käy django tutoriaali läpi ja käytä siinä `Visual Studio Code` koodi editoria.
 Tutoriaalissa käydään läpi miten luodaa html, css ja python tiedostoja ja myös SQL tietokannasta on oma osio.
-Tutoriaalissa on valmiita koodi pohjia, joita lisätään tiedostoihin, jotka tehdään `Visual Studio Codeen`. Näin opit miten koodia luodaan ja miten se vaikutta muihin tiedostoihin, kun niihin lisätää koodia ja ne on sympioosissa.
+Tutoriaalissa on valmiita koodipohjia, joita lisätään tiedostoihin, jotka tehdään `Visual Studio Codeen`. Näin opit miten koodia luodaan ja miten se vaikutta muihin tiedostoihin, kun niihin lisätää koodia ja ne on sympioosissa.
+Django tutoriaalissa on myös tehtäviä joka osion lopussa, jotta voit tehdä ne ja tarkastaa, kuinka paljon tietoa jäi päähän lukiessasi osion tietoja ja lisätessäsi ne omaan django projektiin.
 
 # Tilanvarausjärjestelmä kaikkien tilojen varaamiseen/vuokraamiseen.
 Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatkokehitystä varten.
