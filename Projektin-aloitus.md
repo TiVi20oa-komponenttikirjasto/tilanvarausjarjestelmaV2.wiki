@@ -7,6 +7,7 @@ Tutoriaalissa käydään läpi miten luodaan html, css ja python tiedostoja ja m
 Tutoriaalissa on valmiita koodipohjia, joita lisätään tiedostoihin, jotka tehdään `Visual Studio Codeen`. Näin opit miten koodia luodaan ja miten se vaikuttaa muihin tiedostoihin, kun niihin lisätää koodia ja ne on sympioosissa.
 Django tutoriaalissa on myös tehtäviä joka osion lopussa, jotta voit tehdä ne ja tarkastaa, kuinka paljon tietoa jäi päähän lukiessasi osion tietoja ja lisätessäsi ne omaan django projektiin. Django tutoriaalin läpi käymiseen menee noi 1-3 päivää ja sen jälkeen pääset luomaan projektia haluamallasi tavalla.
 
+
 # Tilanvarausjärjestelmä kaikkien tilojen varaamiseen/vuokraamiseen.
 Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatkokehitystä varten.
 
