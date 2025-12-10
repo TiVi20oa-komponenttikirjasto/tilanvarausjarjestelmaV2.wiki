@@ -11,4 +11,5 @@ Tilanvarausjärjestelmä(TilanvarausjärjestelmäV2) on Django-pohjainen web-sov
 
 # Pääominaisuudet
 Kaikki järjestelmän tilat näytetään listauksena ja ne voi filtteröidä sen mukaan minkälaista tilaa etsii ja miltä alueelta.
-Tiloista näkee yksittäisen tilan tiedot ja varauskalentein, josta voi varata itselleen tilan haluamalleen vapaille päiville
+Tiloista näkee yksittäisen tilan tiedot ja varauskalenterin, josta voi varata itselleen tilan haluamalleen vapaille päiville.
+Tiloja voidaan etsiä seuraavilla kriteereillä: `ID-numero`, `Sijainti (Maakunta)`, `Kunta`, `Tilan tyyppi (Toimisto, Kokoushuone, Konfressihuone, taoahtumatila)`, `Julkisuus (Julkinen/Yksityinen)`, `Palvelutyyppi (Vuokra/Laina)`, `Koko (neliömetrit, min.max)`, `Kapasiteetti (henkilöt, min-max)`.
