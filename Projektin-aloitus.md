@@ -1,4 +1,5 @@
-# Projektin aloitus, käy w3school django tutoriaali läpi, jotta tiedät miten projekti alustetaan ja jatka sen jälkeen projektin työstämistä haluamallasi tavalla. Tässä linkki `W3School`-tutoriaaliin https://www.w3schools.com/django/index.php.
+# Projektin aloitus
+Käy w3school django tutoriaali läpi, jotta tiedät miten projekti alustetaan ja jatka sen jälkeen projektin työstämistä haluamallasi tavalla. Tässä linkki `W3School`-tutoriaaliin https://www.w3schools.com/django/index.php.
 
 # Tilanvarausjärjestelmä kaikkien tilojen varaamiseen/vuokraamiseen.
 Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatkokehitystä varten.
