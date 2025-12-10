@@ -1,4 +1,4 @@
-# Projektin aloitus
+# Django tutoriaali
 Käy w3school django tutoriaali läpi, jotta tiedät miten projekti alustetaan ja jatka sen jälkeen projektin työstämistä haluamallasi tavalla. 
 Ensimmäiseksi käydään läpi miten Django asennetaan ja määritellään. Sen jälkeen ruvetaan luomaan Django sovellusta.
 Tässä linkki `W3School`-tutoriaaliin https://www.w3schools.com/django/index.php.
