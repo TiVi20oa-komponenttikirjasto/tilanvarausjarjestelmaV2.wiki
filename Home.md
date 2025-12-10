@@ -23,4 +23,4 @@ Uuden käyttäjän pitää rekisteröityä käyttäjäksi, jos hän haluaa nähd
 ## Tilojen hallinta
 Admin käyttöliittymällä on oikeus muokata ja hallita kaikkia tiloja. Myös rekisteröityneet käyttäjät pystyvät hallitsemaan omia lisäämiään tiloja. Rekisteröitynyt käyttäjä pystyy poistamaan tiloista Vuokrauksen/Lainauksen ja käyttäjä voi poistaa koko tilan järjestelmästä.
 
-#
+# Projektin arkkitehtuuri
