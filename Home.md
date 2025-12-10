@@ -5,3 +5,9 @@ Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatk
 Järjestelmän tarkoituksena on tarjota käyttäjälle tilanvarausjärjestelmä, jonka kautta voidaan varata/vuokrata tiloja yksityisiltä ja julkisilta toimijoilta. Käyttäjä näkee vapaana olevat tilat ja pystyy valitsemaan niistä itselle parhaan sopivan vaihtoehdon. Käyttäjä näkee myös, jos tilat ovat varatut, jotta ei pysty varaamaan/vuokraamaan päällekkäin tilaa muiden käyttäjien kanssa. Peruskäyttäjät näkee myös kaikki omat varaukset ja ajankohdat varauksille ja näin ollen pystyy myös muokkaamaan ja peruttamaan niitä. Käyttäjä näkee myös tilojen koot ja pystyy valitsemaan itselleen tilan, jossa järjestää tilaisuus tietylle henkilömäärälle. Ylläpitäjä käyttäjä pystyy tekemään varauksia, näkemään ajankohdat, muokata ja peruttaa varauksia.
 
 [Ylläpitäjälle sivu](url)
+
+# Yleiskatsaus (TilanvarausjärjestelmäV2) on Django-pohjainen web-sovellus, joka mahdollistaa tilojen esim. (toimistojen, kokoushuoneiden, konferenssihuoneiden, ja tapahtumatilojen) varaamisen online-järjestelmän kautta. Järjestelmä on suunniteltu tilojen hallintaan ja niiden varaamiseen käyttäjien kesken.
+
+# Pääominaisuudet
+Kaikki järjestelmän tilat näytetään listauksena ja ne voi filtteröidä sen mukaan minkälaista tilaa etsii ja miltä alueelta.
+Tiloista näkee yksittäisen tilan tiedot ja varauskalentein, josta voi varata itselleen tilan haluamalleen vapaille päiville
