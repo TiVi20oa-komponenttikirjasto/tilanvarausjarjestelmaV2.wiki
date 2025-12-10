@@ -6,7 +6,8 @@ Järjestelmän tarkoituksena on tarjota käyttäjälle tilanvarausjärjestelmä,
 
 [Ylläpitäjälle sivu](url)
 
-# Yleiskatsaus (TilanvarausjärjestelmäV2) on Django-pohjainen web-sovellus, joka mahdollistaa tilojen esim. (toimistojen, kokoushuoneiden, konferenssihuoneiden, ja tapahtumatilojen) varaamisen online-järjestelmän kautta. Järjestelmä on suunniteltu tilojen hallintaan ja niiden varaamiseen käyttäjien kesken.
+# Yleiskatsaus 
+(TilanvarausjärjestelmäV2) on Django-pohjainen web-sovellus, joka mahdollistaa tilojen esim. (toimistojen, kokoushuoneiden, konferenssihuoneiden, ja tapahtumatilojen) varaamisen online-järjestelmän kautta. Järjestelmä on suunniteltu tilojen hallintaan ja niiden varaamiseen käyttäjien kesken.
 
 # Pääominaisuudet
 Kaikki järjestelmän tilat näytetään listauksena ja ne voi filtteröidä sen mukaan minkälaista tilaa etsii ja miltä alueelta.
