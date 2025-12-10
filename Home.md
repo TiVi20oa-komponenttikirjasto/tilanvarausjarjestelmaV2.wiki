@@ -17,3 +17,6 @@ Tiloja voidaan etsiä seuraavilla kriteereillä: `ID-numero`, `Sijainti (Maakunt
 # Tilojen varaaminen
 Tilaa vuokraava näkee interaktiivisen `FullCalendar`-pohjaisen varauskalenterin, josta hän voi tehdä varauksia, että näkemään jo tekemänsä varauksen. Käyttäjä pystyy myös poistamaan varauksensa. Käyttäjät voivat nähdä jo muitten varaamat päivät punaisella. Omat varaukset näkyvät oranssina ja vapaat päivät muuttumat vihreiksi, kun on valinnut päivät, jotka eivät ole varatut. Kalenterissa näkyy myös keltaisella, se päivä joka on tänään. Omat varaukset näkyvät myös sivupalkista.
 
+# Käyttäjäprofiili
+Uuden käyttäjän pitää rekisteröityä käyttäjäksi, jos hän haluaa nähdä omat tiedot ja varaushistorian. Varauksia voi tehdä myös ilman käyttäjää, tulee vain täyttää omat tiedot, kuten nimi ja sähköpostiosoite, jotta varaus menee läpi. Tiedot täytetään kalenteri näkymän yllä olevaan lomakkeeseen. Varaukset liitetään tunnistettuihin käyttäjiin, eli rekisteröityihin käyttäjäiin, että lomakkeen täyttäneisiin henkilöihin, jotka on antanut tarvittavat tiedot itsestään.
+
