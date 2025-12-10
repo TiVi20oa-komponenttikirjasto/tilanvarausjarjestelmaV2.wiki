@@ -1,5 +1,7 @@
 # Projektin aloitus
 Käy w3school django tutoriaali läpi, jotta tiedät miten projekti alustetaan ja jatka sen jälkeen projektin työstämistä haluamallasi tavalla. Tässä linkki `W3School`-tutoriaaliin https://www.w3schools.com/django/index.php.
+Käy django tutoriaali läpi ja käytä siinä `Visual Studio Code` koodi editoria.
+Tutoriaalissa käydään läpi miten luodaa html, css ja python tiedostoja ja myös SQL tietokannasta on oma osio.
 
 # Tilanvarausjärjestelmä kaikkien tilojen varaamiseen/vuokraamiseen.
 Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatkokehitystä varten.
