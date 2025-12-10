@@ -27,4 +27,4 @@ Admin käyttöliittymällä on oikeus muokata ja hallita kaikkia tiloja. Myös r
 `Backend: Django 4.2.21 (Python web-framework)`, `Tietokanta: SQLLite3 (kehitys) / tuotanto-konfigurointi saatavilla`, `Frontend: Django Templates (HTML + CSS + JavaScript)`, `Kalenteriliitäntä: Fullcalendar`,  
 
 ## Pääsivut ja näkymät
-Etusivu on sovelluksen pääsivu, joka näyttää tervetuloviestin ja linkit tärkeimpiin osioihin. Tilat luetteloidaan `spaces` sivulla. Sivulla näkee kaikki listatut tilat ja kalenteri näkymän saa näkyviin, kun avaat tilan tiedot. Spaces sivulla on interaktiivinen suodatinlomake. Tiloja voi etsiä esim. `ID`, `tyyppi`, `sijainti`, `kunta`, `osoite` mukaan.
+Etusivu on sovelluksen pääsivu, joka näyttää tervetuloviestin ja linkit tärkeimpiin osioihin. Tilat luetteloidaan `spaces` sivulla. Sivulla näkee kaikki listatut tilat ja kalenteri näkymän saa näkyviin, kun avaat tilan tiedot. Spaces sivulla on interaktiivinen suodatinlomake. Tiloja voi etsiä esim. `ID`, `tyyppi`, `sijainti`, `kunta`, `osoite` mukaan. Jokaisessa tilassa on linkki `näytä tiedot & varaa`, josta pääsee kalenteri näkymään ja varaamaan tilasta itselleen sopivat vapaana olevat päivät.
