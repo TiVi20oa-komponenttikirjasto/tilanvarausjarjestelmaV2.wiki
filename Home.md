@@ -20,3 +20,5 @@ Tilaa vuokraava näkee interaktiivisen `FullCalendar`-pohjaisen varauskalenterin
 # Käyttäjäprofiili
 Uuden käyttäjän pitää rekisteröityä käyttäjäksi, jos hän haluaa nähdä omat tiedot ja varaushistorian. Varauksia voi tehdä myös ilman käyttäjää, tulee vain täyttää omat tiedot, kuten nimi ja sähköpostiosoite, jotta varaus menee läpi. Tiedot täytetään kalenteri näkymän yllä olevaan lomakkeeseen. Varaukset liitetään tunnistettuihin käyttäjiin, eli rekisteröityihin käyttäjäiin, että lomakkeen täyttäneisiin henkilöihin, jotka on antanut tarvittavat tiedot itsestään.
 
+# Tilojen hallinta
+Admin käyttöliittymällä on oikeus muokata ja hallita kaikkia tiloja. Myös rekisteröityneet käyttäjät pystyvät hallitsemaan omia lisäämiään tiloja. Rekisteröitynyt käyttäjä pystyy poistaamaan tiloista Vuokrauksen/Lainauksen ja käyttäjä voi poistaa koko tilan jätjestelmästä.
