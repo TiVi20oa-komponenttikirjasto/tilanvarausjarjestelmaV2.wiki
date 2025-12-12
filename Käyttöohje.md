@@ -16,4 +16,4 @@ Vaihe 3: Täytä rekisteröintilomake
 
 | Kenttä | Kuvaus |
 |---|---|
-
+Etunimi | Sinun etunimi |
