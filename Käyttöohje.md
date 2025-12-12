@@ -6,7 +6,7 @@
 
 ## Peruskäyttäjän ohjeet
 
-1. Rekisteröityminen
+## 1. Rekisteröityminen
 
 Vaihe 1: Mene sovelluksen etusivulle. 
 Avaa selain ja mene osoitteeseen `http://127.0.0.1:8000/` (kehitys-sivu) sovelluksen osoite.
@@ -30,7 +30,7 @@ Vaihe 4: Napsauta "Rekisteröidy" -painiketta
 - Järjestelmä luo sinulle käyttäjätilin
 - Sinut ohjataan kirjautumissivulle
 
-2. Kirjautuminen
+## 2. Kirjautuminen
 
 Vaihe 1: Napsauta "Kirjaudu" -painiketta navigaatiosta
 
@@ -48,7 +48,7 @@ Vaihe 3: Napsauta "Kirjaudu" -painiketta
 
 Huomio: Jos unohdat salasanasi, ota yhteyttä järjestelmänvalvojaan.
 
-3. Tilojen etsiminen ja suodattaminen
+## 3. Tilojen etsiminen ja suodattaminen
 
 Vaihe 1: Siirry tilojen sivulle
 
@@ -92,7 +92,7 @@ Vaihe 4: Napsauta "Hae" -painiketta
 - Järjestelmä näyttää suodatetut tilat
 - Napsauta "Tyhjennä" jos haluat poistaa suodattimet ja nähdä kaikki tilat.
 
-4. Tilan varaaminen
+## 4. Tilan varaaminen
 
 Vaihe 1: Valitse tila ja napsauta "Näytä tiedot & varaa"
 
