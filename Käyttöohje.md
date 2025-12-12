@@ -126,3 +126,4 @@ Varaaminen:
 - Valitse haluamasi vapaat päivät väri valkoisella ja kun varaat niitä ne muuttuvat vihreäksi. 
 - Voit maalata päivät vetämällä aloitus päivästä siihen päivään johon asti haluat tehdä varauksen.
 - Jos teit virheen, napsauta "Tyhjennä valinnat" -painiketta ja aloita uudelleen. Edellyttää sitä ettei ole jo hyväksynyt varausta.
+
