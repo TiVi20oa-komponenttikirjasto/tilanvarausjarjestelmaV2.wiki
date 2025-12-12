@@ -57,3 +57,31 @@ Vaihe 1: Siirry tilojen sivulle
 Vaihe 2: Näet tilakorteissa seuraavat tiedot:
 
 -> `Tilan ID`, `Tilan tyyppi`, `Sijainti (Maakunta)`, `Osoite ja kunta`, `Palvelutyyppi`, `Koko`, `Kapasiteetti`.
+
+Vaihe 3: Käytä suodattimia tilojen etisiäksesi (valinnainen)
+
+ID: Kirjoita tilan ID-numero jos tiedät sen
+Sijainti: Kirjoita maakunta (esim. "Uusimaa", "Varsinais-Suomi")
+Kunta: Kirjoita kunnan nimi (esim "Helsinki", "Turku")
+Tilan tyyppi: Valitse lista
+- Kaikki tyypit
+- Toimisto
+- Kokoushuone
+- Konferenssihuone
+- Tapahtumatila
+Julkisuus
+- Kaikki julkisuudet
+- Julkinen (Kaikille avoin)
+- Yksityinen (rajoitettu)
+Palvelutyyppi
+- Kaikki palvelut
+- Vuokra (maksetaan käytöstä)
+- Laina (ilmainen käyttö)
+Koko neliömetrit: Anna pienin ja suurin koko
+- Min: esim. 20
+- Max: esim.20
+
+Vaihe 4: Napsauta "Hae" -painiketta
+
+- Järjestelmä näyttää suodatetut tilat
+- Napsauta "Tyhjennä" jos haluat poistaa suodattimet ja nähdä kaikki tilat.
