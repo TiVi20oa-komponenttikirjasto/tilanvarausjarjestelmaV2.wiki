@@ -148,4 +148,4 @@ Vaihe 6: Varaus vahvistetaan
 - Näet vahvistussanoman
 - Kalenterissa näkyvät päivät muuttuvat oranssiksi (omat varaukset)
 
-## Varausten hallinta
+## 5. Varausten hallinta
