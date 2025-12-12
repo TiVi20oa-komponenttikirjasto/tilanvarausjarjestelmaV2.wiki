@@ -54,4 +54,17 @@ Vaihe 1: Siirry tilojen sivulle
 
 - Napsauta "Tilat" navigaatiossa tai mene osoitteeseen /spaces/
 
-Vaihe 2: Näet tilakorteissa seuraavat tiedot
+Vaihe 2: Näet tilakorteissa seuraavat tiedot:
+
+┌─────────────────────────────────┐
+│ ID:123                          │  ← Tilan ID-numero
+│ Toimisto                        │  ← Tilan tyyppi
+│ Uusimaa                         │  ← Sijainti (Maakunta)
+│ Testikatu 1, Helsinki           │  ← Osoite ja Kunta
+├─────────────────────────────────┤
+│ Palvelu: Vuokra                 │
+│ Koko: 50 m²                     │
+│ Kapasiteetti: 10 henkilöä       │
+├─────────────────────────────────┤
+│ [Näytä tiedot & varaa]          │
+└─────────────────────────────────┘
