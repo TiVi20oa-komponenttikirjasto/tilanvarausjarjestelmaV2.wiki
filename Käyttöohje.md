@@ -1,1 +1,2 @@
-Tätä täytetään, kun ohjelma saadaan valmiiksi.
+Tilanvarausjärjestelmä - Käyttöohjeet
+
