@@ -137,3 +137,13 @@ Jos et ole kirjautunut:
 - Täytä nimesi
 - Täytä sähköpostiosoitteesi
 - Täytä puhelinnumerosi (valinnainen)
+
+Vaihe 5: Tarkista varaus ja vahvista
+- Tarkista valitut päivät 
+- Tarkista varaajan tiedot
+- Napsauta "Vahvista varaus" -painiketta
+
+Vaihe 6: Varaus vahvistetaan
+- Järjestelmä tallentaa varauksesi
+- Näet vahvistussanoman
+- Kalenterissa näkyvät päivät muuttuvat oranssiksi (omat varaukset)
