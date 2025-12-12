@@ -66,3 +66,21 @@ python manage.py runserver
 python manage.py runserver
 # Käy osoitteessa http://127.0.0.1:8000/
 ```
+## Tietokannan resetointi (kehitys)
+
+```
+# Poista vanha tietokanta
+rm db.sqlite3
+
+# Poista migraatiot (paitsi __init__.py)
+# Käy user/migrations/ ja poista kaikki paitsi __init__.py
+
+# Tee uudet migraatiot
+python manage.py makemigrations
+
+# Käytä migraatioita
+python manage.py migrate
+
+# Luo uusi superuser
+python manage.py createsuperuser
+```
