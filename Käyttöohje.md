@@ -22,7 +22,7 @@ Sukunimi | Sinun sukunimi |
 Käyttäjänimi | Järjestelmässä käytettävä nimi (ei välejä) |
 Sähköpostiosoite | Sähköpostiosoitteesi (varmista oikeinkirjoitus) |
 Puhelinnumero | Puhelinnumerosi (valinnainen) |
-Salasana | Vahva salasana (vähintään |
+Salasana | Vahva salasana (vähintään 8 merkkiä) |
 Salasanan vahvistus | Kirjoita sama salasana uudelleen |
 
 Vaihe 4: Napsauta "Rekisteröidy" -painiketta
