@@ -118,3 +118,6 @@ Kalenterin värikoodaus:
 | VÄRI | MERKITYS |
 |---|---|
 Punainen | Muiden varaama (ei voi varata) |
+Oranssi | Sinun varaama (voit perua)
+Vihreä | Valitsemasi päivät varattavaksi |
+Keltainen | Tämän hetkinen päivä |
