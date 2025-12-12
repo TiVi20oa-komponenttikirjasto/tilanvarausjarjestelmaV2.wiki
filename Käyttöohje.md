@@ -61,8 +61,11 @@ Vaihe 2: Näet tilakorteissa seuraavat tiedot:
 Vaihe 3: Käytä suodattimia tilojen etisiäksesi (valinnainen)
 
 ID: Kirjoita tilan ID-numero jos tiedät sen
+
 Sijainti: Kirjoita maakunta (esim. "Uusimaa", "Varsinais-Suomi")
+
 Kunta: Kirjoita kunnan nimi (esim "Helsinki", "Turku")
+
 Tilan tyyppi: Valitse lista
 - Kaikki tyypit
 - Toimisto
