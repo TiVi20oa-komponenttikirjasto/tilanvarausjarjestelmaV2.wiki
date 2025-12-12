@@ -56,4 +56,4 @@ Vaihe 1: Siirry tilojen sivulle
 
 Vaihe 2: Näet tilakorteissa seuraavat tiedot:
 
--> Tilan ID
+-> `Tilan ID`, `Tilan tyyppi`, `Sijainti (Maakunta)`, `Osoite ja kunta`, `Palvelutyyppi`, `Koko`, `Kapasiteetti`.
