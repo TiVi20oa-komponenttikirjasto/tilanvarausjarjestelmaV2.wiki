@@ -7,6 +7,7 @@
 ## Peruskäyttäjän ohjeet
 
 1. Rekisteröityminen
+
 Vaihe 1: Mene sovelluksen etusivulle. 
 Avaa selain ja mene osoitteeseen `http://127.0.0.1:8000/` (kehitys-sivu) sovelluksen osoite.
 
