@@ -40,3 +40,18 @@ Vaihde 2: Täytä kirjautumistieto
 |---|---|
 Käyttäjänimi | Rekisteröinnissä luomasi käyttäjänimi
 Salasana | Rekisteröinnissä valitsemasi salasana
+
+Vaihe 3: Napsauta "Kirjaudu" -painiketta
+
+- Järjestelmä vahvistaa tietosi ja kirjaa sinut sisään
+- Pääset sovelluksen kaikkiin ominaisuuksiin
+
+Huomio: Jos unohdat salasanasi, ota yhteyttä järjestelmänvalvojaan.
+
+3. Tilojen etsiminen ja suodattaminen
+
+Vaihe 1: Siirry tilojen sivulle
+
+- Napsauta "Tilat" navigaatiossa tai mene osoitteeseen /spaces/
+
+Vaihe 2: Näet tilakorteissa seuraavat tiedot
