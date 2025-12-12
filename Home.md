@@ -60,3 +60,9 @@ python manage.py createsuperuser
 # Käynnistä dev-palvelin
 python manage.py runserver
 ```
+## Dev-palvelimen käyttäminen
+
+```
+python manage.py runserver
+# Käy osoitteessa http://127.0.0.1:8000/
+```
