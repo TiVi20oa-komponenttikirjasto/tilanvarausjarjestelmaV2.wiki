@@ -110,3 +110,11 @@ Näkyvissä olevat tiedot:
 - Tilan julkisuus: Julkinen vai yksityinen
 - Tilan koko: Neliömetrit
 - Tilan kapasiteetti: Montako henkilöä mahtuu
+
+Vaihe 3: Tee varaus kalenterin avulla
+
+Kalenterin värikoodaus:
+
+| VÄRI | MERKITYS |
+|---|---|
+Punainen | Muiden varaama (ei voi varata) |
