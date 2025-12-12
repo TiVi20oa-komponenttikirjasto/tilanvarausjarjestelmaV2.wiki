@@ -33,3 +33,30 @@ Etusivu on sovelluksen pääsivu, joka näyttää tervetuloviestin ja linkit tä
 Siirry osoitteeseen `/admin/`.
 Kun olet luonut sinne superuser-tunnuksen, pystyt hallinnoimaan tiloja, varauksia ja käyttäjiä.
 Uuden tilan lisääminen Admin puolella, valitset "Add Space" ja täytät kentät: `Omistaja (Owner)`, `Sijainti/Maakunta (Location)`, `Osoite (Address)`, `Kunta (Municipality)`, `Tyyppi (Type)`, `Julkisuus (Publicity)`, `Palvelutyyppi (Service Type)`, `Koko neliömetreinä (Size)`, `Kapasiteetti henkilöissä (Capacity)`. Tilojen muokkaaminen admin puolella: Napsauta muokattavaa tilaa ja muuta tiedot ja paina `tallenna (Save)`. Tilojen poistaminen `admin` puolella: Valitse poistettava tila ja napauta `Poista (Delete)`. Varausten hallinta: Kaikki varaukset näkyy `tapahtuma puolella (Events)` ja `admin` voi poistaa ja muokata niitä tarvittaessa. 
+
+## Projektin lataaminen itselleen
+
+```
+# Kloonaa repo
+git clone https://github.com/50904/tilanvarausjarjestelmaV2.git
+cd tilanvarausjarjestelmaV2
+
+# Luo virtuaaliympäristö
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+# tai
+venv\Scripts\activate     # Windows
+
+# Asenna riippuvuudet
+pip install -r requirements.txt
+
+# Tee migraatiot
+python manage.py makemigrations
+python manage.py migrate
+
+# Luo superuser
+python manage.py createsuperuser
+
+# Käynnistä dev-palvelin
+python manage.py runserver
+```
