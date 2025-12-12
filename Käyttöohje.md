@@ -105,7 +105,7 @@ Näkyvissä olevat tiedot:
 - ID: Tilan tunniste
 - Sijainti (maakunta): Tilan maakunta
 - Osoite: Tilan fyysinen osoite
-- Tilan tyyppi: Mikä tila tyyppi on
+- Tilan tyyppi: Mikä tilan tyyppi on
 - Palvelutyyppi: Vuokra vai laina
 - Tilan julkisuus: Julkinen vai yksityinen
 - Tilan koko: Neliömetrit
