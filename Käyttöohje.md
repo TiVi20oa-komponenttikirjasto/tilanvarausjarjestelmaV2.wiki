@@ -24,3 +24,9 @@ Sähköpostiosoite | Sähköpostiosoitteesi (varmista oikeinkirjoitus) |
 Puhelinnumero | Puhelinnumerosi (valinnainen) |
 Salasana | Vahva salasana (vähintään |
 Salasanan vahvistus | Kirjoita sama salasana uudelleen |
+
+Vaihe 4: Napsauta "Rekisteröidy" -painiketta
+
+- Järjestelmä luo sinulle käyttäjätilin
+- Sinut ohjataan kirjautumissivulle
+
