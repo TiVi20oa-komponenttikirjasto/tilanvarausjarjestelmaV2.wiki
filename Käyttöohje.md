@@ -30,3 +30,13 @@ Vaihe 4: Napsauta "Rekisteröidy" -painiketta
 - Järjestelmä luo sinulle käyttäjätilin
 - Sinut ohjataan kirjautumissivulle
 
+2. Kirjautuminen
+
+Vaihe 1: Napsauta "Kirjaudu" -painiketta navigaatiosta
+
+Vaihde 2: Täytä kirjautumistieto
+
+| Kenttä | Kuvaus |
+|---|---|
+Käyttäjänimi | Rekisteröinnissä luomasi käyttäjänimi
+Salasana | Rekisteröinnissä valitsemasi salasana
