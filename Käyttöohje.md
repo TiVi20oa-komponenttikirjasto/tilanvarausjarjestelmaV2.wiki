@@ -17,3 +17,9 @@ Vaihe 3: Täytä rekisteröintilomake
 | Kenttä | Kuvaus |
 |---|---|
 Etunimi | Sinun etunimi |
+Sukunimi | Sinun sukunimi |
+Käyttäjänimi | Järjestelmässä käytettävä nimi (ei välejä) |
+Sähköpostiosoite | Sähköpostiosoitteesi (varmista oikeinkirjoitus) |
+Puhelinnumero | Puhelinnumerosi (valinnainen) |
+Salasana | Vahva salasana (vähintään |
+Salasanan vahvistus | Kirjoita sama salasana uudelleen |
