@@ -91,3 +91,22 @@ Vaihe 4: Napsauta "Hae" -painiketta
 
 - Järjestelmä näyttää suodatetut tilat
 - Napsauta "Tyhjennä" jos haluat poistaa suodattimet ja nähdä kaikki tilat.
+
+4. Tilan varaaminen
+
+Vaihe 1: Valitse tila ja napsauta "Näytä tiedot & varaa"
+
+- Näet yksityiskohtaiset tilan tiedot
+- Näet vuosikalenterin varaustilanteen
+
+Vaihe 2: Tutustu tilan tietoihin
+
+Näkyvissä olevat tiedot:
+- ID: Tilan tunniste
+- Sijainti (maakunta): Tilan maakunta
+- Osoite: Tilan fyysinen osoite
+- Tilan tyyppi: Mikä tila tyyppi on
+- Palvelutyyppi: Vuokra vai laina
+- Tilan julkisuus: Julkinen vai yksityinen
+- Tilan koko: Neliömetrit
+- Tilan kapasiteetti: Montako henkilöä mahtuu
