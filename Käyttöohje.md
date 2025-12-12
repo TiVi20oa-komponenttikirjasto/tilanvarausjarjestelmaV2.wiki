@@ -149,3 +149,28 @@ Vaihe 6: Varaus vahvistetaan
 - Kalenterissa näkyvät päivät muuttuvat oranssiksi (omat varaukset)
 
 ## 5. Varausten hallinta
+
+Varausten katseleminen:
+
+1. Kirjaudu sisään
+2. Etsi navigaatiosta "Profiili" tai "Omat varaukset" -linkki
+2. Näet listan kaikista varauksistasi
+
+Varausten peruuttaminen:
+
+Tapa 1: Tilojen sivulta
+
+1. Siirry tilojen sivulle (/spaces/)
+2. Kirjautuneena käyttäjänä näet sivupalkissa "Omat varaukset"
+3. Etsi peruutettava varaus
+4. Napsauta "Peruuta" -painiketta
+5. Vahvista kysymykseen "Haluatko varmasti peruuttaa varauksen?"
+6. Varaus peruutetaan
+
+Tapa 2: Tilan tiedot -sivulta
+
+1. Avaa tila jonka varausta haluat peruuttaa
+2. Kalenterissa näet omat varaukset (oranssi)
+3. Napsauta oranssilla värillä olevaa päivää
+4. Napsauta "Peruuta varaus" -painiketta
+5. Vahvista peruutus
