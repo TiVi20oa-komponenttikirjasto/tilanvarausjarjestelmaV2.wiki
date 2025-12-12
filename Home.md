@@ -32,3 +32,4 @@ Etusivu on sovelluksen pääsivu, joka näyttää tervetuloviestin ja linkit tä
 ## Järjestelmänvalvojan ohjeet
 Siirry osoitteeseen `/admin/`.
 Kun olet luonut sinne superuser-tunnuksen, pystyt hallinnoimaan tiloja, varauksia ja käyttäjiä.
+Uuden tilan lisääminen Admin puolella, valitset "Add Space" ja täytät kentät: `Omistaja (Owner)`, `Sijainti/Maakunta (Location)`, `Osoite (Address)`, `Kunta (Municipality)`, `Tyyppi (Type)`, `Julkisuus (Publicity)`, `Palvelutyyppi (Service Type)`, `Koko neliömetreinä (Size)`, `Kapasiteetti henkilöissä (Capacity)`. 
