@@ -15,4 +15,5 @@ Vaihe 2: Napsauta "Rekisteröidy" -linkki
 Vaihe 3: Täytä rekisteröintilomake
 
 | Kenttä | Kuvaus |
+|---|---|
 
