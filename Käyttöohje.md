@@ -127,3 +127,13 @@ Varaaminen:
 - Voit maalata päivät vetämällä aloitus päivästä siihen päivään johon asti haluat tehdä varauksen.
 - Jos teit virheen, napsauta "Tyhjennä valinnat" -painiketta ja aloita uudelleen. Edellyttää sitä ettei ole jo hyväksynyt varausta.
 
+Vaihe 4: Täytä varaajan tiedot
+
+Jos olet kirjautunut:
+- Tiedot täytetään automaattisesti
+- Voit tarkastaa että ne ovat oikein
+
+Jos et ole kirjautunut:
+- Täytä nimesi
+- Täytä sähköpostiosoitteesi
+- Täytä puhelinnumerosi (valinnainen)
