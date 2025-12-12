@@ -58,7 +58,7 @@ Vaihe 2: Näet tilakorteissa seuraavat tiedot:
 
 -> `Tilan ID`, `Tilan tyyppi`, `Sijainti (Maakunta)`, `Osoite ja kunta`, `Palvelutyyppi`, `Koko`, `Kapasiteetti`.
 
-Vaihe 3: Käytä suodattimia tilojen etisiäksesi (valinnainen)
+Vaihe 3: Käytä suodattimia tilojen etisimiseksi (valinnainen)
 
 ID: Kirjoita tilan ID-numero jos tiedät sen
 
@@ -72,14 +72,17 @@ Tilan tyyppi: Valitse lista
 - Kokoushuone
 - Konferenssihuone
 - Tapahtumatila
+
 Julkisuus
 - Kaikki julkisuudet
 - Julkinen (Kaikille avoin)
 - Yksityinen (rajoitettu)
+
 Palvelutyyppi
 - Kaikki palvelut
 - Vuokra (maksetaan käytöstä)
 - Laina (ilmainen käyttö)
+
 Koko neliömetrit: Anna pienin ja suurin koko
 - Min: esim. 20
 - Max: esim.20
