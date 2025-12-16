@@ -174,3 +174,10 @@ Tapa 2: Tilan tiedot -sivulta
 3. Napsauta oranssilla värillä olevaa päivää
 4. Napsauta "Peruuta varaus" -painiketta
 5. Vahvista peruutus
+
+## Profiilin hallinta
+Profiilin katseleminen:
+1. Kirjaudu sisään
+2. Napsauta kirjautunut nappia
+3. Näet seuraavat tiedot Oma profiili: `Käyttäjänimi`, `Sähköposti`, `Etunimi`, `Sukunimi`, `Liittynyt`, `Muokkaa profiilia`, `Omat varaukset`, `Luo tila`, `Omat tilat`.
+
