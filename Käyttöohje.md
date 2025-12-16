@@ -294,3 +294,8 @@ PUBLICITY | VALITSE : PUBLIC (JULKINEN) TAI PRIVATE (YKSITYINEN) |
 SERVICE TYPE | VALITSE: RENTAL (VUOKRA) TAI LOAN (LAINA)
 SIZE | NELIÖMETRIT (ESIM. "50") |
 CAPACITY | HENKILÖMÄÄRÄ (ESIM. "10")
+
+3. Täytä valinnaiset kentät
+4. Napsauta "Save" -painiketta
+5. Tila luodaan ja se näkyy tilojen listassa.
+
