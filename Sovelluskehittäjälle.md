@@ -33,6 +33,5 @@ Riippuvuudet (requirements.txt)
 - `Pillow==10.1.0`
 
 Tiedostojen Hallinta
-Static Files: Django staticfiles
-Media Files: Django media handling + Pillow
-Kuvat: ImageField with Pillow backend
+- Static Files: Django staticfiles
+- Media Files: Django media handling + Pillow
