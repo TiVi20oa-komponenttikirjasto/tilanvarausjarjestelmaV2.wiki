@@ -247,3 +247,21 @@ oman tilan poistaminen: Paina tilanmuokkauksessa `Delete` nappia, jos haluat poi
 Tilassa olevat varaukset:
 1. Siirry tilojen sivuille /spaces/
 2.Näet kalenterissa kaikki tilalla olevat varaukset.
+
+# 3. Järjestelmänvalvojan ohjeet
+1. Järjestelmänvalvoja (Admin) hallinnoi koko järjestelmää ja admin oikeudet kattavat:
+- `Uusien tilojen luomisen`
+- `Tilojen poistamisen`
+- `Varausten hallinnan`
+- `Käyttäjäoikeuksien hallinta`
+- `Tilan omistajien määritteleminen`
+
+## Admin-paneelin pääsy
+Vaihe 1: Siirry osoitteeseen `/admin/`
+Vaihe 2: Kirjaudu sisään Django Administration /admin/ puolelle
+- Käytä `superuser-tunnusta`
+- `Käyttäjänimi` ja `Salasana` jotka loit alussa.
+Vaihe 3: Tämän jälkeen näet admin-paneelin päävalikon
+
+
+
