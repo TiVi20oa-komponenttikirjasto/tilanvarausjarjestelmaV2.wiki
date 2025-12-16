@@ -178,6 +178,7 @@ Tapa 2: Tilan tiedot -sivulta
 ## Profiilin hallinta
 Profiilin katseleminen:
 1. Kirjaudu sisään
-2. Napsauta kirjautunut nappia
+2. Napsauta `kirjautunut` nappia
 3. Näet seuraavat tiedot Oma profiili: `Käyttäjänimi`, `Sähköposti`, `Etunimi`, `Sukunimi`, `Liittynyt`, `Muokkaa profiilia`, `Omat varaukset`, `Luo tila`, `Omat tilat`.
 
+## Profiilin muokkaaminen:
