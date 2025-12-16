@@ -208,7 +208,7 @@ Profiilin katseleminen:
 1. Tilan omistaja on käyttäjä, jonka omistuksessa jokin tila on. Omistaja voi hallita omia tilojaan.
 2. Oman tilan pystyy luomaan, kun on rekisteröitynyt käyttäjäksi
 3. Kun näpäytät omat tilat, näet kaikki omat tilasi
-4 Tilakortissa on nämä tiedot
+4. Tilakortissa on nämä tiedot
 - `Sijainti (Maakunta)`
 - `Osoite`
 - `Kunta`
