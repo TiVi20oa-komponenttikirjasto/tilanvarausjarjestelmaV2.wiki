@@ -184,11 +184,11 @@ Profiilin katseleminen:
 ## Profiilin muokkaaminen:
 1. Kirjaudu sisään
 2. Napsauta `kirjautunut` nappia
-3. Napsauta "Muokkaa profiilia"
+3. Napsauta `Muokkaa profiilia`
 4. Muuta haluamasi tiedot:
-- Käyttäjä
-- Sähköposti
-- Etunimi
-- Sukunimi
+- `Käyttäjä`
+- `Sähköposti`
+- `Etunimi`
+- `Sukunimi`
 5. Napsauta `Tallenna muutokset` (Jos haluat peruttaa muutokset, paina peruta nappia)
 6. Tiedot päivitetään
