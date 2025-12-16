@@ -238,3 +238,4 @@ oman tilan muokkaaminen:
 3. Napsauta "Save"
 
 oman tilan poistaminen: Paina tilanmuokkauksessa `Delete` nappia, jos haluat poistaa tilan
+
