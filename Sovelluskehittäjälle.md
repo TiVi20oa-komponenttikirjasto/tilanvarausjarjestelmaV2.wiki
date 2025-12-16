@@ -37,7 +37,7 @@ Tiedostojen Hallinta
 - Media Files: Django media handling + Pillow
 
 ## Dokumentaation päivitys
-Kun teet muutoksia projektiin, päivitä:
+#### Kun teet muutoksia projektiin, päivitä:
 1 `README.md` - Yleiskatsaus ja pika-aloitus
 2. Tämä dokumentti - Tekninen yksityiskohta
 3. Koodikommentit - Docstringit funktioille ja luokille
