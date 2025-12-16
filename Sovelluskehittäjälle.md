@@ -29,8 +29,8 @@ Frontend
 - `Responsive Design: Custom media queries`
  
 Riippuvuudet (requirements.txt)
-Django==4.2.21
-Pillow==10.1.0
+- `Django==4.2.21`
+- `Pillow==10.1.0`
 
 Tiedostojen Hallinta
 Static Files: Django staticfiles
