@@ -204,3 +204,18 @@ Profiilin katseleminen:
 4. Napsauta `Vaihda salasana` -painiketta
 5. Salasana vaihtuu ja sinut ohjataan kirjautumissivuille
 
+## Tilan omistajan ohjeet
+1. Tilan omistaja on käyttäjä, jonka omistuksessa jokin tila on. Omistaja voi hallita omia tilojaan.
+2. Oman tilan pystyy luomaan, kun on rekisteröitynyt käyttäjäksi
+3. Kun näpäytät omat tilat, näet kaikki omat tilasi
+4 Tilakortissa on nämä tiedot
+- `Sijainti (Maakunta)`
+- `Osoite`
+- `Kunta`
+- `Tyyppi`
+- `Palvelutyyppi`
+- `Julkisuus`
+- `Koko`
+- `Kapasiteetti`
+5. Tiloja pystyy muokkaamaan ja poistamaan halutessaan
+6. Tilaa luotaessa täytetään kaikki tilakortin vaadittavat tiedot. 
