@@ -239,3 +239,11 @@ oman tilan muokkaaminen:
 
 oman tilan poistaminen: Paina tilanmuokkauksessa `Delete` nappia, jos haluat poistaa tilan
 
+## Varausten katseleminen Admin paneelista:
+1. Kirjaudu sisään Django Administration /admin/ puolelle
+2. Valitse → "Events"
+3. Näet kaikki varaukset
+
+Tilassa olevat varaukset:
+1. Siirry tilojen sivuille /spaces/
+2.Näet kalenterissa kaikki tilalla olevat varaukset.
