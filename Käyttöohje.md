@@ -306,3 +306,39 @@ CAPACITY | HENKILÖMÄÄRÄ (ESIM. "10")
 
 ## 5. Tilan poistaminen
 1. Valitse tila /spaces/ kohdasta ja paina poista niin tila poistuu listalta
+
+## 6 Varausten hallinta
+Varausten listaus: 
+1. Admin-paneelissa napsauta → "Events"
+2. Näet kaikki varaukset taulukossa
+
+Varausten sarakkeet:
+- `ID: Varauksen tunniste`
+- `User: varauksen tekijä`
+- `Reserver Email: Varaajan sähköposti`
+- `Title: Varattu` 
+- `Start: Varauksen loppumisaika`
+- `End: Varauksen loppumisaika`
+
+Varausten tarkastelu Django Administration /admin/ puolella
+1. Napsauta varauksen ID:tä
+2. Näet kaikki varauksen tiedot
+
+Varauksen Poistaminen:
+
+1. Mene varausten listaan
+2. Valitse poistettava varaus (valintaruutu)
+3. Valitse "Delete selected events" pudotusvalikosta
+4. Napsauta "Go"
+5. Vahvista
+6. Varaus poistetaan
+
+Uuden varauksen luominen (admin):
+1. Napsauta "Add Event"
+2. Täytä:
+- Space: Valitse varataan tila
+- User: Valitse varauksen tekijä
+- Start: Varauksen alkamisaika
+- End: Varauksen loppumisaika
+- Reserver Email: Varaajan sähköposti
+3. Napsauta "Save"
