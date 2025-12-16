@@ -263,5 +263,8 @@ Vaihe 2: Kirjaudu sisään Django Administration /admin/ puolelle
 - `Käyttäjänimi` ja `Salasana` jotka loit alussa.
 Vaihe 3: Tämän jälkeen näet admin-paneelin päävalikon
 
-
+## 2. Tilojen hallinta
+Tilojen listaus: 
+1. Admin-paneelissa napsauta -> `spaces`
+2. Näet kaikki järjestelmän tilat taulukosta 
 
