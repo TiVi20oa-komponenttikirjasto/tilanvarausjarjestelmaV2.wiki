@@ -249,7 +249,7 @@ Tilassa olevat varaukset:
 2.Näet kalenterissa kaikki tilalla olevat varaukset.
 
 # 3. Järjestelmänvalvojan ohjeet
-1. Järjestelmänvalvoja (Admin) hallinnoi koko järjestelmää ja admin oikeudet kattavat:
+Järjestelmänvalvoja (Admin) hallinnoi koko järjestelmää ja admin oikeudet kattavat:
 - `Uusien tilojen luomisen`
 - `Tilojen poistamisen`
 - `Varausten hallinnan`
