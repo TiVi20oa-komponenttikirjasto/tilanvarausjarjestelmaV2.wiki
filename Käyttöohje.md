@@ -279,7 +279,7 @@ Sarakkeet taulukossa:
 - `Size: Koko`
 - `Capacity: Kapasiteetti`
 
-Uuden tilan lisääminen:
+## 3. Uuden tilan lisääminen:
 1. Napsauta `Add space` - painiketta
 2. Täytä kaikki vaaditut kentät
 
@@ -299,3 +299,10 @@ CAPACITY | HENKILÖMÄÄRÄ (ESIM. "10")
 4. Napsauta "Save" -painiketta
 5. Tila luodaan ja se näkyy tilojen listassa.
 
+## 4. Tilan muokkaaminen: 
+1. Napsauta muokattavaa tilaa
+2. Muuta haluamasi kentät
+3. Napsauta "Save"
+
+## 5. Tilan poistaminen
+1. Valitse tila /spaces/ kohdasta ja paina poista niin tila poistuu listalta
