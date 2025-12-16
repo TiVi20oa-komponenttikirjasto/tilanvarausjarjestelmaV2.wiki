@@ -38,7 +38,7 @@ Tiedostojen Hallinta
 
 ## Dokumentaation päivitys
 #### Kun teet muutoksia projektiin, päivitä:
-1 `README.md` - Yleiskatsaus ja pika-aloitus
+1. `README.md` - Yleiskatsaus ja pika-aloitus
 2. Tämä dokumentti - Tekninen yksityiskohta
 3. Koodikommentit - Docstringit funktioille ja luokille
 4. GHANGELOG.MD - Versiohistoria
