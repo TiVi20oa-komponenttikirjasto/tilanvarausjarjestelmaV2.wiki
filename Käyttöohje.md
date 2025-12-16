@@ -219,3 +219,22 @@ Profiilin katseleminen:
 - `Kapasiteetti`
 5. Tiloja pystyy muokkaamaan ja poistamaan halutessaan
 6. Tilaa luotaessa täytetään kaikki tilakortin vaadittavat tiedot. 
+
+## Oman tilan hallinta Admin-paneelin kautta:
+1. Kirjaudu sisään Django Administration /admin/ puolelle
+2. Näet tilat `Spaces` puolella.
+
+oman tilan muokkaaminen:
+1. Admin-paneelissa valitse oman tilasi
+2. Muuta haluamasi tiedot:
+- `Sijainti (Maakunta)`
+- `Osoite`
+- `Kunta`
+- `Tyyppi`
+- `Palvelutyyppi`
+- `Julkisuus`
+- `Koko`
+- `Kapasiteetti`
+3. Napsauta "Save"
+
+oman tilan poistaminen: Paina tilanmuokkauksessa `Delete` nappia, jos haluat poistaa tilan
