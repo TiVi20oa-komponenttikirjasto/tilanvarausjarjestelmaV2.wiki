@@ -256,7 +256,7 @@ Järjestelmänvalvoja (Admin) hallinnoi koko järjestelmää ja admin oikeudet k
 - `Käyttäjäoikeuksien hallinta`
 - `Tilan omistajien määritteleminen`
 
-## Admin-paneelin pääsy
+## 1. Admin-paneelin pääsy
 Vaihe 1: Siirry osoitteeseen `/admin/`
 Vaihe 2: Kirjaudu sisään Django Administration /admin/ puolelle
 - Käytä `superuser-tunnusta`
