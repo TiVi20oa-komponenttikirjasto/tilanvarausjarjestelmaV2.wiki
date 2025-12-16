@@ -175,7 +175,7 @@ Tapa 2: Tilan tiedot -sivulta
 4. Napsauta "Peruuta varaus" -painiketta
 5. Vahvista peruutus
 
-## Profiilin hallinta
+## 6. Profiilin hallinta
 Profiilin katseleminen:
 1. Kirjaudu sisään
 2. Napsauta `kirjautunut` nappia
