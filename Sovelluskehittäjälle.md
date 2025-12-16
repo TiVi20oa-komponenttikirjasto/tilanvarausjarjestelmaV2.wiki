@@ -11,3 +11,28 @@ Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat 
 #### Tyyppi: Django-pohjainen web-sovellus
 #### Tarkoitus: Tilojen varausjärjestelmä
 #### Repository: https://github.com/50904/tilanvarausjarjestelmaV2
+
+TEKNOLOGIA STACK
+- `Backend`
+- `Framework: Django 4.2.21`
+- `Python: 3.13 (cpython-313)`
+- `Tietokanta: SQLite3 (kehitys) - db.sqlite3`
+- `ORM: Django ORM`
+- `Authentication: Django built-in auth system`
+- `Admin: Django Admin (customized)`
+
+Frontend
+- `Template Engine: Django Templates`
+- `CSS: Custom CSS (ei frameworkeja)`
+- `JavaScript: Vanilla JS + FullCalendar v5`
+- `Kalenteri: FullCalendar (local static bundle)`
+- `Responsive Design: Custom media queries`
+ 
+Riippuvuudet (requirements.txt)
+Django==4.2.21
+Pillow==10.1.0
+
+Tiedostojen Hallinta
+Static Files: Django staticfiles
+Media Files: Django media handling + Pillow
+Kuvat: ImageField with Pillow backend
