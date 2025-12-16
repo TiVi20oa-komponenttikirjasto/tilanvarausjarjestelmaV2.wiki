@@ -342,3 +342,37 @@ Uuden varauksen luominen (admin):
 - End: Varauksen loppumisaika
 - Reserver Email: Varaajan sähköposti
 3. Napsauta "Save"
+
+## 7. Käyttäjien hallinta
+Käyttäjien Listaus:
+
+1. Admin-paneelissa napsauta "Authentication and Authorization" → "Users"
+2. Näet kaikki käyttäjät
+
+Käyttäjän Tarkastelu:
+
+1. Napsauta käyttäjän nimeä listasta
+2. Näet käyttäjän tiedot ja kaikki hänen tekemänsä varaukset
+
+Staff-oikeuksien Antaminen:
+
+1. Avaa muokattava käyttäjä
+2. Merkitse "Staff status" -valintaruutu
+3. Napsauta "Save"
+4. Käyttäjä näkee nyt admin-paneelin
+
+Superuser-oikeuksien Antaminen:
+
+1. Avaa muokattava käyttäjä
+2. Merkitse sekä "Staff status" että "Superuser status"
+3. Napsauta "Save"
+4. Käyttäjällä on kaikki oikeudet
+
+Käyttäjän Poistaminen:
+
+1. Mene käyttäjien listaan
+2. Valitse poistettava käyttäjä
+3. Valitse "Delete selected users" pudotusvalikosta
+4. Napsauta "Go"
+5. Vahvista
+6. Käyttäjä poistetaan (myös hänen varauksensa)
