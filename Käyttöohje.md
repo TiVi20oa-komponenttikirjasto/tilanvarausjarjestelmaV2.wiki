@@ -192,3 +192,15 @@ Profiilin katseleminen:
 - `Sukunimi`
 5. Napsauta `Tallenna muutokset` (Jos haluat peruttaa muutokset, paina peruta nappia)
 6. Tiedot päivitetään
+
+## Salasanan muokkaaminen:
+1. Kirjaudu sisään
+2. Napsauta `kirjautunut` nappia
+3. Napsauta `Muokkaa profiilia`
+4. Täytä lomake
+- `Nykyinen salasana (varmistukseski)`
+- `Uusi salasana`
+- `Uusi salasana (uudelleen)`
+4. Napsauta `Vaihda salasana` -painiketta
+5. Salasana vaihtuu ja sinut ohjataan kirjautumissivuille
+
