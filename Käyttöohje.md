@@ -268,3 +268,21 @@ Tilojen listaus:
 1. Admin-paneelissa napsauta -> `spaces`
 2. Näet kaikki järjestelmän tilat taulukosta 
 
+Sarakkeet taulukossa:
+- `ID: Tilan tunniste`
+- `Owner: Tilan omistaja`
+- `Location: Tilan sijainti`
+- `Address: Osoite`
+- `Municipality: Kunta`
+- `Publicity: Julkisuus`
+- `Service Type: Palvelutyyppi`
+- `Size: Koko`
+- `Capacity: Kapasiteetti`
+
+Uuden tilan lisääminen:
+1. Napsauta `Add space` - painiketta
+2. Täytä kaikki vaaditut kentät
+
+| PAKOLLINEN TIETO | SELITYS |
+|---|---|
+OWNER | VALITSE KÄYTTÄJÄ (TILAN OMISTAJA( |
