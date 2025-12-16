@@ -10,7 +10,7 @@ Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat 
 #### Projektin nimi: tilanvarausjarjestelmaV2
 #### Tyyppi: Django-pohjainen web-sovellus
 #### Tarkoitus: Tilojen varausjärjestelmä
-#### Repository: https://github.com/50904/tilanvarausjarjestelmaV2
+#### Repository: https://github.com/TiVi20oa-komponenttikirjasto/tilanvarausjarjestelmaV2
 
 TEKNOLOGIA STACK
 - `Backend`
