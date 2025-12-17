@@ -12,8 +12,4 @@ Django tutoriaalissa on myös tehtäviä joka osion lopussa, jotta voit tehdä n
 Wikissä on käyttöohjeet ja ohjeita ohjelmistokehittäjälle, sovelluksen jatkokehitystä varten.
 
 ## Tilanvarausjärjestelmän toiminta
-Järjestelmän tarkoituksena on tarjota käyttäjäille tilanvarausjärjestelmä, jonka kautta voidaan varata/vuokrata tiloja yksityisiltä ja julkisilta toimijoilta. Käyttäjä näkee vapaana olevat tilat ja pystyy valitsemaan niistä itselle parhaan sopivan vaihtoehdon. Käyttäjä näkee myös, jos tilat ovat varatut, jotta ei pysty varaamaan/vuokraamaan päällekkäin tilaa muiden käyttäjien kanssa. Peruskäyttäjät näkee myös kaikki omat varaukset ja ajankohdat varauksille ja näin ollen pystyy myös muokkaamaan ja peruttamaan niitä. Käyttäjä näkee myös tilojen koot ja pystyy valitsemaan itselleen tilan, jossa järjestää tilaisuus tietylle henkilömäärälle.
-
-Ryhmän pääkäyttäjä pystyy myös varaamaan/vuokraamaan tiloja, näkemään ajankohdat, pystyy muokkamaan ja peruuttamaan varauksia. Ryhmän muut jäsenet, pystyy näkemään varauksien tiedot, mutta ei pysty muokkaamaan eikä peruttamaan niitä.
-
-Ylläpitäjä käyttäjä pystyy tekemään varauksia, näkemään ajankohdat, muokata ja peruttaa varauksia.
+Järjestelmän tarkoituksena on tarjota käyttäjälle tilanvarausjärjestelmä, jonka kautta voidaan varata/vuokrata tiloja yksityisiltä ja julkisilta toimijoilta. Käyttäjä näkee vapaana olevat tilat ja pystyy valitsemaan niistä itselle parhaan sopivan vaihtoehdon. Käyttäjä näkee myös, jos tilat ovat varatut, jotta ei pysty varaamaan/vuokraamaan päällekkäin tilaa muiden käyttäjien kanssa. Peruskäyttäjät näkee myös kaikki omat varaukset ja ajankohdat varauksille ja näin ollen pystyy myös muokkaamaan ja peruttamaan niitä. Käyttäjä näkee myös tilojen koot ja pystyy valitsemaan itselleen tilan, jossa järjestää tilaisuus tietylle henkilömäärälle. Ylläpitäjä käyttäjä pystyy tekemään varauksia, näkemään ajankohdat, muokata ja peruttaa varauksia.
